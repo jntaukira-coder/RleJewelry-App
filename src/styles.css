@@ -1,3 +1,11 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import "tailwindcss";
+@import "tailwindcss";
+
+/* Hide horizontal scrollbar */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
